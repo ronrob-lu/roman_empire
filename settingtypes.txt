@@ -1,0 +1,21 @@
+# This file contains settings of roman_empire that can be changed in minetest.conf
+
+#    Enable or disable Roman Ruins mode.
+#    When enabled (true), upper levels of generated structures are eroded into ruins.
+#    When disabled (false), structures generate fully intact.
+roman_empire_enable_ruins (Enable Roman Ruins mode) bool true
+
+#    Enable or disable logging in debug.txt and server console.
+roman_empire_enable_logging (Enable Roman Empire logging) bool true
+
+#    Generate no more than this many Roman buildings per mapchunk (80x80x80 blocks).
+roman_empire_max_per_mapchunk (Max buildings per mapchunk) int 10 0 30
+
+#    How many Roman buildings shall be generated on average per mapchunk?
+roman_empire_buildings_wanted_per_mapchunk (Average buildings per mapchunk) float 1.0 0.0 20
+
+#    Additional chance (in percent) per mapchunk.
+roman_empire_additional_chance (Additional buildings chance per mapchunk) int 5 0 100
+
+#    Chance (1 in N) that a standalone column group is spawned instead of a building.
+roman_empire_standalone_column_chance (Standalone column chance, 1 in N) int 3 1 20
